@@ -1,8 +1,7 @@
 import React, { Suspense } from 'react';
 // @ts-ignore
 import Sidebar from 'remote/Sidebar';
-// @ts-ignore
-import Dashboard from 'remote/Dashboard';
+import Dashboard from '../../components/Dashboard';
 
 const Loading = () => (
   <div style={{
